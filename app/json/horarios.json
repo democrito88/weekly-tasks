@@ -1,0 +1,386 @@
+[
+    {
+        "name": "Rodrigo",
+        "avatar": "https://github.com/democrito88.png",
+        "days": [
+            {
+                "dayName": "Domingo",
+                "backgroundColor": "bg-gray-100",
+                "tasks": [
+                    
+                    {
+                        "hour": "07h",
+                        "title": "Apanhar cocô"
+                    },
+                    {
+                        "hour": "08h30",
+                        "title": "Organizar remédios"
+                    },
+                    {
+                        "hour": "09h",
+                        "title": "Lavar banheiros"
+                    },
+                    {
+                        "hour": "11h",
+                        "title": "Varrer cozinha e sala"
+                    },
+                    {
+                        "hour": "16h",
+                        "title": "Fazer o jantar"
+                    },
+                    {
+                        "hour": "19h",
+                        "title": "Preparar marmita"
+                    },
+                    {
+                        "hour": "20h",
+                        "title": "Mesa do café da manhã"
+                    }
+                ]
+            },
+            {
+                "dayName": "Segunda-feira",
+                "backgroundColor": "bg-blue-100",
+                "tasks": [
+                    
+                    {
+                        "hour": "07h",
+                        "title": "Lixo pra fora"
+                    },
+                    {
+                        "hour": "15h",
+                        "title": "Varrer o andar de cima"
+                    },
+                    {
+                        "hour": "16h",
+                        "title": "Fazer o jantar"
+                    },
+                    {
+                        "hour": "17h",
+                        "title": "Apanhar cocô"
+                    },
+                    {
+                        "hour": "19h",
+                        "title": "Preparar marmita"
+                    },
+                    {
+                        "hour": "20h",
+                        "title": "Mesa do café da manhã"
+                    },
+                    {
+                        "hour": "21h",
+                        "title": ""
+                    }
+                ]
+            },
+            {
+                "dayName": "Terça-feira",
+                "backgroundColor": "bg-green-100",
+                "tasks": [
+                    
+                    {
+                        "hour": "07h",
+                        "title": "Apanhar cocô"
+                    },
+                    {
+                        "hour": "15h",
+                        "title": "Varrer quartos e corredor"
+                    },
+                    {
+                        "hour": "16h",
+                        "title": "Fazer o jantar"
+                    },
+                    {
+                        "hour": "19h",
+                        "title": "Preparar marmita"
+                    },
+                    {
+                        "hour": "20h",
+                        "title": "Mesa do café da manhã"
+                    },
+                    {
+                        "hour": "21h",
+                        "title": ""
+                    },
+                    {
+                        "hour": "22h",
+                        "title": ""
+                    }
+                ]
+            },
+            {
+                "dayName": "Quarta-feira",
+                "backgroundColor": "bg-yellow-100",
+                "tasks": [
+                    
+                    {
+                        "hour": "07h",
+                        "title": "Lixo pra fora"
+                    },
+                    {
+                        "hour": "17h",
+                        "title": "Fazer o jantar"
+                    },
+                    {
+                        "hour": "18h",
+                        "title": "Apanhar cocô"
+                    },
+                    {
+                        "hour": "19h",
+                        "title": "Preparar marmita"
+                    },
+                    {
+                        "hour": "20h",
+                        "title": "Mesa do café da manhã"
+                    },
+                    {
+                        "hour": "21h",
+                        "title": ""
+                    },
+                    {
+                        "hour": "22h",
+                        "title": ""
+                    }
+                ]
+            },
+            {
+                "dayName": "Quinta-feira",
+                "backgroundColor": "bg-purple-100",
+                "tasks": [
+                    
+                    {
+                        "hour": "07h",
+                        "title": "Apanhar cocô"
+                    },
+                    {
+                        "hour": "15h",
+                        "title": "Varrer área de serviço"
+                    },
+                    {
+                        "hour": "16h",
+                        "title": "Fazer o jantar"
+                    },
+                    {
+                        "hour": "19h",
+                        "title": "Preparar marmita"
+                    },
+                    {
+                        "hour": "20h",
+                        "title": "Mesa do café da manhã"
+                    },
+                    {
+                        "hour": "21h",
+                        "title": ""
+                    },
+                    {
+                        "hour": "22h",
+                        "title": ""
+                    }
+                ]
+            },
+            {
+                "dayName": "Sexta-feira",
+                "backgroundColor": "bg-pink-100",
+                "tasks": [
+                    
+                    {
+                        "hour": "07h",
+                        "title": "Lixo pra fora"
+                    },
+                    {
+                        "hour": "15h",
+                        "title": "Varrer cozinha e sala"
+                    },
+                    {
+                        "hour": "16h",
+                        "title": "Fazer o jantar"
+                    },
+                    {
+                        "hour": "17h",
+                        "title": "Apanhar cocô"
+                    },
+                    {
+                        "hour": "18h",
+                        "title": ""
+                    },
+                    {
+                        "hour": "20h",
+                        "title": "Mesa do café da manhã"
+                    },
+                    {
+                        "hour": "21h",
+                        "title": ""
+                    }
+                ]
+            },
+            {
+                "dayName": "Sábado",
+                "backgroundColor": "bg-gray-100",
+                "tasks": [
+                    
+                    {
+                        "hour": "07h",
+                        "title": "Apanhar cocô"
+                    },
+                    {
+                        "hour": "09h",
+                        "title": "Lavar banheiros"
+                    },
+                    {
+                        "hour": "11h",
+                        "title": "Varrer cozinha e sala"
+                    },
+                    {
+                        "hour": "12h",
+                        "title": ""
+                    },
+                    {
+                        "hour": "16h",
+                        "title": "Fazer o jantar"
+                    },
+                    {
+                        "hour": "19h",
+                        "title": ""
+                    },
+                    {
+                        "hour": "20h",
+                        "title": "Mesa do café da manhã"
+                    }
+
+                ]
+            }
+        ]        
+    },
+    {
+        "name": "João Gabriel",
+        "avatar": "https://yt3.googleusercontent.com/CfIe4VyPBRqV5_Lt83ymyv7e02skZZ-uePwKlD1kiNCvT29l_u981ES7ly9UDwVfuGJCHtwXbQ=s900-c-k-c0x00ffffff-no-rj",
+        "days": [
+            {
+                "dayName": "Domingo",
+                "backgroundColor": "bg-blue-100",
+                "tasks": [
+                    {
+                        "hour": "06h30",
+                        "title": "Alimentar Jujuba"
+                    },
+                    {
+                        "hour": "19h30",
+                        "title": "Alimentar Jujuba"
+                    },
+                    {
+                        "hour": "20h",
+                        "title": "Guardar brinquedos e materiais"
+                    }
+                ]
+            },
+            {
+                "dayName": "Segunda-feira",
+                "backgroundColor": "bg-blue-100",
+                "tasks": [
+                    {
+                        "hour": "06h30",
+                        "title": "Alimentar Jujuba"
+                    },
+                    {
+                        "hour": "19h30",
+                        "title": "Alimentar Jujuba"
+                    },
+                    {
+                        "hour": "20h",
+                        "title": "Guardar brinquedos e materiais"
+                    }
+                ]
+            },
+            {
+                "dayName": "Terça-feira",
+                "backgroundColor": "bg-green-100",
+                "tasks": [
+                    {
+                        "hour": "06h30",
+                        "title": "Alimentar Jujuba"
+                    },
+                    {
+                        "hour": "19h30",
+                        "title": "Alimentar Jujuba"
+                    },
+                    {
+                        "hour": "20h",
+                        "title": "Guardar brinquedos e materiais"
+                    }
+                ]
+            },
+            {
+                "dayName": "Quarta-feira",
+                "backgroundColor": "bg-yellow-100",
+                "tasks": [
+                    {
+                        "hour": "06h30",
+                        "title": "Alimentar Jujuba"
+                    },
+                    {
+                        "hour": "19h30",
+                        "title": "Alimentar Jujuba"
+                    },
+                    {
+                        "hour": "20h",
+                        "title": "Guardar brinquedos e materiais"
+                    }
+                ]
+            },
+            {
+                "dayName": "Quinta-feira",
+                "backgroundColor": "bg-purple-100",
+                "tasks": [
+                    {
+                        "hour": "06h30",
+                        "title": "Alimentar Jujuba"
+                    },
+                    {
+                        "hour": "19h30",
+                        "title": "Alimentar Jujuba"
+                    },
+                    {
+                        "hour": "20h",
+                        "title": "Guardar brinquedos e materiais"
+                    }
+                ]
+            },
+            {
+                "dayName": "Sexta-feira",
+                "backgroundColor": "bg-pink-100",
+                "tasks": [
+                    {
+                        "hour": "06h30",
+                        "title": "Alimentar Jujuba"
+                    },
+                    {
+                        "hour": "19h30",
+                        "title": "Alimentar Jujuba"
+                    },
+                    {
+                        "hour": "20h",
+                        "title": "Guardar brinquedos e materiais"
+                    }
+                ]
+            },
+            {
+                "dayName": "Sábado",
+                "backgroundColor": "bg-gray-100",
+                "tasks": [
+                    {
+                        "hour": "06h30",
+                        "title": "Alimentar Jujuba"
+                    },
+                    {
+                        "hour": "19h30",
+                        "title": "Alimentar Jujuba"
+                    },
+                    {
+                        "hour": "20h",
+                        "title": "Guardar brinquedos e materiais"
+                    }
+                ]
+            }
+        ]
+    }
+]
